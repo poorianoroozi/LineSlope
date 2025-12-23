@@ -1,0 +1,36 @@
+public class LineSlope {
+    public static void main(String[] args) {
+        double m = 2.0;
+        double b = 1.0;
+        
+        int t1 = 0;
+        int t2 = 1;
+        int t3 = 2;
+        
+        double x1 = t1;
+        double y1 = m * x1 + b;
+        
+        double x2 = t2;
+        double y2 = m * x2 + b;
+        
+        double x3 = t3;
+        double y3 = m * x3 + b;
+        
+        System.out.println("نقاط روی خط y = " + m + "x + " + b + ":");
+        System.out.println("نقطه 1 (t=" + t1 + "): (" + x1 + ", " + y1 + ")");
+        System.out.println("نقطه 2 (t=" + t2 + "): (" + x2 + ", " + y2 + ")");
+        System.out.println("نقطه 3 (t=" + t3 + "): (" + x3 + ", " + y3 + ")");
+        
+        double slope12 = (y2 - y1) / (x2 - x1);
+        double slope23 = (y3 - y2) / (x3 - x2);
+        
+        System.out.println("شیب بین نقطه 1 و 2: " + slope12);
+        System.out.println("شیب بین نقطه 2 و 3: " + slope23);
+        
+        if (slope12 == slope23) {
+            System.out.println("خط شیب ثابتی دارد: m = " + slope12);
+        } else {
+            System.out.println("نقاط روی یک خط صاف نیستند!");
+        }
+    }
+}
